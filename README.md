@@ -36,6 +36,7 @@ Features real-time weather from Open-Meteo with animated rain, snow, thunderstor
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/weathr.svg)](https://repology.org/project/weathr/versions)<br>
 ![Winget](https://img.shields.io/winget/v/Veirt.weathr)
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/weathr/)
 
 ## Installation
 
